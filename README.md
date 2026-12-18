@@ -118,10 +118,10 @@ bun test        # tests
 
 Issues and pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) has the setup, the map of the code and the few rules that keep it small.
 
-## License
-
-MIT. See [LICENSE](LICENSE).
-
 ## Cursor plugin
 
 The `logbook` Cursor plugin lives in this repo (`.cursor-plugin/plugin.json`, `mcp.json`, `skills/logbook`). Install it from the Cursor Marketplace, set `LOGBOOK_URL`, and approve the OAuth prompt once. Manual setup: add `{ "mcpServers": { "logbook": { "url": "https://logbook.example.com/mcp" } } }` to `~/.cursor/mcp.json`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
